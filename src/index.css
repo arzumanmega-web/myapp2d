@@ -153,12 +153,12 @@ body {
     left: 75%;
     width: 210px;
     background-color: #182235;
-    border: 1px solid #09e540;
+    border: 1px solid #e57309;
     border-radius: 10px;
     padding: 12px;
     font-size: 13px;
     line-height: 1.45;
-    color: #05dac8;
+    color: #daa805;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
     opacity: 0;
     visibility: hidden;
